@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Login</h2>
+
+    <form onsubmit="return loginValidate()">
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <p id="loginError" class="error"></p>
+
+      <button type="submit">Login</button>
+    </form>
+
+    <a href="forgot.html">Forgot Password?</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

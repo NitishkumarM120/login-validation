@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Forgot Password</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Reset Password</h2>
+
+    <form onsubmit="return resetPassword()">
+      <input type="password" id="newPassword" placeholder="New Password">
+      <input type="password" id="confirmPassword" placeholder="Confirm Password">
+      <p id="resetError" class="error"></p>
+
+      <button type="submit">Reset Password</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
